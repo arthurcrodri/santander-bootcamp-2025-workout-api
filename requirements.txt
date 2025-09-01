@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+fastapi-pagination
+alembic
+# Para o driver do SQLite
+pysqlite3-binary
